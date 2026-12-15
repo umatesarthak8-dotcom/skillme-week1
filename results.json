@@ -1,0 +1,150 @@
+[
+  {
+    "id": "T-001",
+    "subject": "Where is my order?",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "We see that your order A123 was shipped and is expected to arrive by 2026-12-15. We’ll forward your request to our shipping team so they can provide a tracking number and update you as soon as possible. If you have any other questions, a human support agent will be in touch shortly."
+  },
+  {
+    "id": "T-002",
+    "subject": "USB-C hub arrived damaged",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Rahul, we’re sorry to hear the USB‑C hub arrived damaged. Since the order is eligible for a refund, a human support agent will follow up with the next steps shortly."
+  },
+  {
+    "id": "T-003",
+    "subject": "Charged twice for my order",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for reaching out about the duplicate charge on your Bluetooth speaker. I’ve forwarded this to a member of our support team who will review your payment details and resolve the issue promptly. They’ll be in touch shortly to confirm the next steps."
+  },
+  {
+    "id": "T-004",
+    "subject": "App crashes on orders page",
+    "category": "bug",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "I'm sorry to hear that the app crashes whenever you try to view your orders. I’ve forwarded this to our technical team, and a support agent will get back to you shortly to help resolve the issue."
+  },
+  {
+    "id": "T-005",
+    "subject": "Refund for monitor light",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for reaching out. Unfortunately, the monitor light was delivered 72 days ago, which is outside our 30‑day return window, so we cannot issue a refund at this time. A member of our support team will review your case and follow up with you shortly."
+  },
+  {
+    "id": "T-006",
+    "subject": "Webcam was supposed to arrive yesterday",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Amit, I’ve checked the status of order A127. The webcam is currently “Out for delivery” with an ETA of December 12th. I’ve forwarded your concern to our shipping team and a human support agent will follow up with you shortly. Thank you for your patience."
+  },
+  {
+    "id": "T-007",
+    "subject": "Please cancel my order",
+    "category": "unknown",
+    "tools_called": [],
+    "hit_cap": false,
+    "reply": "ERROR: Error code: 400 - {'error': {'message': \"Tool call validation failed: tool call validation failed: attempted to call tool 'classify_ticket_category<|channel|>analysis' which was not in request.tools\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{\"name\": \"classify_ticket_category<|channel|>analysis\", \"arguments\": {\"text\":\"Ticket T-007\\\\nFrom: neha.kulkarni@example.com\\\\nOrder ID: A124\\\\nSubject: Please cancel my order\\\\n\\\\nI ordered a mechanical keyboard by mistake and I want to cancel it before it goes out.\"}}'}}"
+  },
+  {
+    "id": "T-008",
+    "subject": "Cannot log in to my account",
+    "category": "bug",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "I'm sorry you're having trouble logging in. A member of our support team will look into this and get back to you shortly."
+  },
+  {
+    "id": "T-009",
+    "subject": "Do you sell gift cards?",
+    "category": "other",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for reaching out. At this time we do not offer gift cards for purchase or electronic delivery. If there's anything else we can help you with, please let us know."
+  },
+  {
+    "id": "T-010",
+    "subject": "Money for cancelled order not received",
+    "category": "billing",
+    "tools_called": [
+      "classify_ticket_category",
+      "lookup_order_status"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for reaching out. Your order A126 was cancelled and the refund process has been initiated. A member of our support team will review your case and follow up with you shortly."
+  },
+  {
+    "id": "T-011",
+    "subject": "Wrong item received",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility"
+    ],
+    "hit_cap": false,
+    "reply": "I’m sorry the wrong item arrived with your order. Since your order (A129) was delivered 12 days ago and is within the 30‑day return window, you’re eligible for a refund. I’m forwarding this to our returns team and they’ll handle the refund processing for you."
+  },
+  {
+    "id": "T-012",
+    "subject": "Tracking says delivered but nothing arrived",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for letting us know. Since the order is marked delivered and is still within the 30‑day return window, you’re eligible for a refund. A member of our support team will reach out shortly to resolve this for you."
+  },
+  {
+    "id": "T-013",
+    "subject": "Different price at payment page",
+    "category": "billing",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Thank you for reaching out. I’m sorry you’re seeing a discrepancy between the cart and the payment page. A human support agent will review your concern and get back to you shortly."
+  },
+  {
+    "id": "T-014",
+    "subject": "Status of order A999",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "I'm sorry, but I couldn't locate any record for order A999. It looks like there might be an issue with the order ID. A human support agent will look into this for you and get back shortly."
+  }
+]

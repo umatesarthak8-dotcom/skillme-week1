@@ -1,0 +1,159 @@
+[
+  {
+    "id": "T-001",
+    "subject": "Where is my order?",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hello Priya, thank you for reaching out. Your order A123 was shipped on 2026-12-12 and is expected to arrive on 2026-12-15. Please keep an eye on your email for delivery updates, and let us know if you have any further questions."
+  },
+  {
+    "id": "T-002",
+    "subject": "USB-C hub arrived damaged",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hello Rahul, we’re sorry to hear about the damaged hub. Your order A125 is eligible for a refund under our 30‑day return policy. Please return the hub to the address on your receipt and we’ll process a full refund of ₹1299 once we receive it. Let us know if you need any further assistance."
+  },
+  {
+    "id": "T-003",
+    "subject": "Charged twice for my order",
+    "category": "billing",
+    "tools_called": [
+      "classify_ticket_category",
+      "lookup_order_status",
+      "check_refund_eligibility"
+    ],
+    "hit_cap": false,
+    "reply": "We’re sorry for the inconvenience. We’ve verified that Order A129 was delivered and you were charged twice. We will issue a refund for the duplicate payment right away; you should see the credit in your account within 5–7 business days."
+  },
+  {
+    "id": "T-004",
+    "subject": "App crashes on orders page",
+    "category": "billing",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Karan, sorry to hear about the crash. We’ve forwarded the issue to our engineering team for investigation and will update you as soon as a fix is available. In the meantime, please let us know which device and OS version you’re using."
+  },
+  {
+    "id": "T-005",
+    "subject": "Refund for monitor light",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hello Sneha, thank you for reaching out. We’ve checked your order (A128) and, unfortunately, the return window has passed—your monitor light was delivered over 30 days ago—so a refund is not eligible under our policy. If you’d like, we can discuss other options such as a repair or replacement. Please let us know how you’d like to proceed."
+  },
+  {
+    "id": "T-006",
+    "subject": "Webcam was supposed to arrive yesterday",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "We’re sorry your webcam hasn’t arrived yet. Your order is listed as “Out for delivery” with an expected delivery date of 2026‑12‑12. We’ll reach out to the courier immediately and let you know the updated status as soon as we have more information."
+  },
+  {
+    "id": "T-007",
+    "subject": "Please cancel my order",
+    "category": "other",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Your order is still in the processing stage, so we can cancel it before it ships. We will proceed with the cancellation and you will not be charged. Thank you for letting us know!"
+  },
+  {
+    "id": "T-008",
+    "subject": "Cannot log in to my account",
+    "category": "bug",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Vikram, I’m sorry you’re having trouble logging in. Could you please let us know if you’re seeing any specific error message or code? We’ll look into this right away and get back to you shortly."
+  },
+  {
+    "id": "T-009",
+    "subject": "Do you sell gift cards?",
+    "category": "other",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Isha, thanks for reaching out! We do sell gift cards, and you can definitely send them to your brother via email. If you'd like to place an order or need any help selecting a card, just let us know and we’ll guide you through the process."
+  },
+  {
+    "id": "T-010",
+    "subject": "Money for cancelled order not received",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "I’ve checked our records and your order A126 was cancelled. As per our policy, any payment for a cancelled order is refunded automatically within 5-7 days. It appears the refund should have already been processed—please allow a couple more days and check your bank statement. If the amount still doesn’t appear, let us know and we’ll investigate further."
+  },
+  {
+    "id": "T-011",
+    "subject": "Wrong item received",
+    "category": "billing",
+    "tools_called": [
+      "lookup_order_status",
+      "classify_ticket_category",
+      "check_refund_eligibility"
+    ],
+    "hit_cap": false,
+    "reply": "Hi Pooja, we’re sorry to hear that you received the wrong item. Since your order is still within the 30‑day return window, we can issue a full refund of ₹2999. Please send the incorrect product back using the prepaid label we’ll provide, and we’ll process the refund once we receive it."
+  },
+  {
+    "id": "T-012",
+    "subject": "Tracking says delivered but nothing arrived",
+    "category": "shipping",
+    "tools_called": [
+      "lookup_order_status",
+      "check_refund_eligibility",
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "Hello Manish, the tracking records show that order A125 (USB‑C Hub) was delivered on 8 December. Because you haven’t received the item and the order is still within the 30‑day return window, we can issue a refund of ₹1,299. Please allow 5–7 business days for the amount to appear on your original payment method. If you have any further questions, feel free to let us know."
+  },
+  {
+    "id": "T-013",
+    "subject": "Different price at payment page",
+    "category": "billing",
+    "tools_called": [
+      "classify_ticket_category"
+    ],
+    "hit_cap": false,
+    "reply": "The amount displayed on the payment page is the final price that will be charged. If you notice a difference, please double‑check that all applicable taxes and fees are included, and let us know if you still think there’s an error."
+  },
+  {
+    "id": "T-014",
+    "subject": "Status of order A999",
+    "category": "shipping",
+    "tools_called": [
+      "classify_ticket_category",
+      "lookup_order_status"
+    ],
+    "hit_cap": false,
+    "reply": "I'm sorry, but I couldn't find any details for order A999. It seems the order ID might be incorrect or hasn't been processed yet. Could you double‑check the ID and let me know?"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "T-001",
+    "subject": "Where is my order?",
+    "body": "Hi, I ordered a wireless mouse last week and I have not received any update. Can you tell me where my package is? Order A123.",
+    "customer_email": "priya.sharma@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": "T-002",
+    "subject": "USB-C hub arrived damaged",
+    "body": "The USB-C hub I received on 8 December has a cracked casing and one port does not work. I would like a refund please.",
+    "customer_email": "rahul.verma@example.com",
+    "order_id": "A125"
+  },
+  {
+    "id": "T-003",
+    "subject": "Charged twice for my order",
+    "body": "I was charged twice for my Bluetooth speaker. I can see two payments in my bank statement. Please fix this.",
+    "customer_email": "ananya.iyer@example.com",
+    "order_id": "A129"
+  },
+  {
+    "id": "T-004",
+    "subject": "App crashes on orders page",
+    "body": "Every time I open the My Orders page in your app it crashes and closes. I have reinstalled it twice and nothing changed.",
+    "customer_email": "karan.mehta@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T-005",
+    "subject": "Refund for monitor light",
+    "body": "I bought a monitor light in October and it has stopped working. I want a refund for it.",
+    "customer_email": "sneha.patil@example.com",
+    "order_id": "A128"
+  },
+  {
+    "id": "T-006",
+    "subject": "Webcam was supposed to arrive yesterday",
+    "body": "My webcam was supposed to be delivered yesterday but it has not arrived yet and the courier is not picking up my calls.",
+    "customer_email": "amit.joshi@example.com",
+    "order_id": "A127"
+  },
+  {
+    "id": "T-007",
+    "subject": "Please cancel my order",
+    "body": "I ordered a mechanical keyboard by mistake and I want to cancel it before it goes out.",
+    "customer_email": "neha.kulkarni@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": "T-008",
+    "subject": "Cannot log in to my account",
+    "body": "I forgot nothing, I typed my password correctly but your website keeps showing an error when I try to log in.",
+    "customer_email": "vikram.singh@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T-009",
+    "subject": "Do you sell gift cards?",
+    "body": "Hello, I would like to buy a gift card for my brother. Do you offer them, and can I send one by email?",
+    "customer_email": "isha.desai@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T-010",
+    "subject": "Money for cancelled order not received",
+    "body": "I cancelled my laptop stand order a week ago but I still have not got my money back. Please check.",
+    "customer_email": "rohan.nair@example.com",
+    "order_id": "A126"
+  },
+  {
+    "id": "T-011",
+    "subject": "Wrong item received",
+    "body": "I ordered a Bluetooth speaker but the box contained a different product. I want my money back.",
+    "customer_email": "pooja.rao@example.com",
+    "order_id": "A129"
+  },
+  {
+    "id": "T-012",
+    "subject": "Tracking says delivered but nothing arrived",
+    "body": "The tracking page says my USB-C hub was delivered on 8 December but I never received it. I would like a refund.",
+    "customer_email": "manish.gupta@example.com",
+    "order_id": "A125"
+  },
+  {
+    "id": "T-013",
+    "subject": "Different price at payment page",
+    "body": "The website showed a lower price in my cart, but the payment page shows a higher amount. Which one is correct?",
+    "customer_email": "divya.menon@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T-014",
+    "subject": "Status of order A999",
+    "body": "Can you tell me the status of order A999? I placed it a few days ago and have not heard anything.",
+    "customer_email": "sagar.bhosale@example.com",
+    "order_id": "A999"
+  }
+]
